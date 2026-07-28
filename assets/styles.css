@@ -1,6 +1,6 @@
 :root {
   --ink: #161513;
-  --cream: #f3e5c5;
+  --cream: #f7d782;
   --paper: #fffdf7;
   --red: #d94435;
   --navy: #18334f;
@@ -9,7 +9,7 @@
   --orange: #d97832;
   --muted: #817b70;
   --line: #c7bda8;
-  --shadow: 6px 6px 0 var(--ink);
+  --shadow: 3px 3px 0 var(--ink);
   --max: 1180px;
 }
 
@@ -24,15 +24,11 @@ html {
 body {
   margin: 0;
   color: var(--ink);
-  background:
-    radial-gradient(circle at 12% 20%, rgb(217 68 53 / 8%) 0 2px, transparent 3px),
-    radial-gradient(circle at 75% 60%, rgb(24 51 79 / 7%) 0 1.5px, transparent 2.5px),
-    var(--cream);
-  background-size: 24px 24px, 19px 19px, auto;
+  background: var(--cream);
   font-family:
     Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
     "Noto Sans", "Noto Sans KR", "Noto Sans JP", Arial, sans-serif;
-  line-height: 1.55;
+  line-height: 1.68;
 }
 
 a {
@@ -75,7 +71,7 @@ button {
   min-height: 76px;
   padding: 12px max(24px, calc((100vw - var(--max)) / 2));
   border-bottom: 3px solid var(--ink);
-  background: rgb(243 229 197 / 94%);
+  background: rgb(247 215 130 / 96%);
   backdrop-filter: blur(12px);
 }
 
@@ -89,16 +85,12 @@ button {
   letter-spacing: -0.8px;
 }
 
-.brand-burst {
-  display: grid;
+.brand-icon {
   width: 42px;
   height: 42px;
-  place-items: center;
-  border: 3px solid var(--ink);
-  background: var(--red);
-  color: var(--paper);
-  clip-path: polygon(50% 0, 61% 18%, 78% 7%, 80% 28%, 100% 28%, 88% 47%, 100% 62%, 78% 66%, 75% 88%, 57% 76%, 45% 100%, 34% 78%, 13% 90%, 19% 68%, 0 58%, 17% 43%, 4% 24%, 27% 25%, 31% 4%);
-  font-weight: 1000;
+  border: 2px solid var(--ink);
+  border-radius: 8px;
+  object-fit: cover;
 }
 
 .desktop-nav {
@@ -202,7 +194,7 @@ p {
   font-size: clamp(64px, 8.5vw, 112px);
   font-weight: 1000;
   letter-spacing: -0.075em;
-  line-height: 0.82;
+  line-height: 1.02;
 }
 
 .hero h1 span {
@@ -229,7 +221,7 @@ p {
   justify-content: center;
   padding: 12px 20px;
   border: 3px solid var(--ink);
-  box-shadow: 4px 4px 0 var(--ink);
+  box-shadow: 3px 3px 0 var(--ink);
   text-decoration: none;
   font-size: 13px;
   font-weight: 1000;
@@ -262,18 +254,7 @@ p {
   padding: 36px;
   border: 4px solid var(--ink);
   background: var(--paper);
-  box-shadow: 12px 12px 0 var(--navy);
-  transform: rotate(1.2deg);
-}
-
-.poster-stripes {
-  position: absolute;
-  inset: -25% -20% auto auto;
-  width: 330px;
-  height: 330px;
-  border-radius: 50%;
-  background: repeating-conic-gradient(var(--yellow) 0 9deg, transparent 9deg 18deg);
-  opacity: 0.75;
+  box-shadow: 5px 5px 0 var(--navy);
 }
 
 .poster-label {
@@ -410,7 +391,7 @@ p {
   font-size: clamp(44px, 6.2vw, 76px);
   font-weight: 1000;
   letter-spacing: -0.06em;
-  line-height: 0.92;
+  line-height: 1.08;
 }
 
 .section-heading > p:last-child {
@@ -498,7 +479,7 @@ p {
   border: 4px solid var(--ink);
   background: var(--navy);
   color: var(--paper);
-  box-shadow: 10px 10px 0 var(--red);
+  box-shadow: 5px 5px 0 var(--red);
 }
 
 .history-card h2 {
@@ -525,7 +506,7 @@ p {
   padding: 28px;
   border: 3px solid var(--ink);
   background: var(--paper);
-  box-shadow: 6px 6px 0 var(--ink);
+  box-shadow: 3px 3px 0 var(--ink);
 }
 
 .keep-grid article:last-child {
@@ -648,7 +629,7 @@ p {
   padding: 20px;
   border: 3px solid var(--ink);
   background: var(--paper);
-  box-shadow: 4px 4px 0 var(--ink);
+  box-shadow: 3px 3px 0 var(--ink);
   text-decoration: none;
   transition: transform 90ms ease, box-shadow 90ms ease;
 }
@@ -686,9 +667,28 @@ p {
   align-items: baseline;
 }
 
+.footer-icon {
+  width: 30px;
+  height: 30px;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
 .site-footer > div strong {
   font-size: 24px;
   font-weight: 1000;
+}
+
+html[lang="ko"] .hero h1,
+html[lang="ko"] .page-hero h1,
+html[lang="ko"] .support-hero h1,
+html[lang="ko"] .business-hero h1,
+html[lang="ja"] .hero h1,
+html[lang="ja"] .page-hero h1,
+html[lang="ja"] .support-hero h1,
+html[lang="ja"] .business-hero h1 {
+  letter-spacing: -0.04em;
+  line-height: 1.1;
 }
 
 .site-footer > div span {
@@ -738,7 +738,7 @@ p {
   height: 280px;
   border: 4px solid var(--ink);
   background: var(--red);
-  box-shadow: 10px 10px 0 var(--navy);
+  box-shadow: 5px 5px 0 var(--navy);
   content: "";
   transform: rotate(2deg);
 }
@@ -836,7 +836,7 @@ p {
   font-size: clamp(30px, 4vw, 46px);
   font-weight: 1000;
   letter-spacing: -0.05em;
-  line-height: 1;
+  line-height: 1.1;
 }
 
 .legal-document h3 {
@@ -924,8 +924,7 @@ p {
   overflow: hidden;
   border: 4px solid var(--ink);
   background: var(--paper);
-  box-shadow: 10px 10px 0 var(--red);
-  transform: rotate(1deg);
+  box-shadow: 5px 5px 0 var(--red);
 }
 
 .ticket-top {
@@ -1110,15 +1109,6 @@ p {
   letter-spacing: -0.02em;
 }
 
-.sheet-note {
-  margin: 0;
-  padding: 18px 28px;
-  border-top: 3px solid var(--ink);
-  background: var(--cream);
-  font-size: 13px;
-  font-weight: 600;
-}
-
 .business-side {
   display: grid;
   gap: 28px;
@@ -1128,7 +1118,7 @@ p {
   padding: 30px;
   border: 3px solid var(--ink);
   background: var(--paper);
-  box-shadow: 6px 6px 0 var(--ink);
+  box-shadow: 3px 3px 0 var(--ink);
 }
 
 .business-side article:nth-child(2) {
@@ -1234,7 +1224,7 @@ p {
     font-size: 18px;
   }
 
-  .brand-burst {
+  .brand-icon {
     width: 36px;
     height: 36px;
   }
